@@ -66,54 +66,6 @@ DOSAR = os.path.dirname(os.path.abspath(sys.argv[0])) or os.getcwd()
 START = os.path.join(DOSAR, "start")
 
 # Căi neobișnuite pentru procese: cache-ul utilizatorului și LaunchAgents.
-CAI_SUSPECTE = ("/Library/LaunchAgents/", "/Users/ana/Library/Caches/")
-# Coduri atribuite capturii pentru exercițiu; nu sunt ID-uri native macOS.
-SUSPECTE_ID = {1001, 1002, 1003}
-
-
-# PARTEA A — procesul și evenimentul ca obiecte
-
-@dataclass
-class Proces:
-    """Un proces macOS din captura demonstrativă."""
-    pid: int
-    nume: str
-    user: str
-    cale: str
-
-    def e_suspect(self):
-        """Sarcina 1. True dacă procesul rulează dintr-o cale suspectă.
-
-        Întoarce True dacă una dintre căile din CAI_SUSPECTE apare în self.cale,
-        altfel False. Cache-ul și LaunchAgents pot necesita verificare.
-
-        Proces(1, "helper", "ana", "/Users/ana/Library/Caches/helper")
-            .e_suspect()  ->  True
-        """
-
-    def e_suspect(self):
-        """Sarcina 1. True dacă procesul rulează dintr-o cale suspectă."""
-
-        return any(c in self.cale for c in CAI_SUSPECTE)
-
-
-@dataclass
-class Eveniment:
-    """Un eveniment normalizat din captura demonstrativă macOS."""
-
-
-import io
-import json
-import os
-import sys
-from dataclasses import dataclass, asdict
-
-sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-
-VERSIUNE = "L9-v1"
-DOSAR = os.path.dirname(os.path.abspath(sys.argv[0])) or os.getcwd()
-START = os.path.join(DOSAR, "start")
-
 CAI_SUSPECTE = (
     "/Library/LaunchAgents/",
     "/Users/ana/Library/Caches/"
