@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1001,
+    "nivel": "warning",
+    "sursa": "authd",
+    "cont": "ana",
+    "mesaj": "Mai multe autentificări eșuate"
+  },
+  {
+    "id": 1001,
+    "nivel": "warning",
+    "sursa": "authd",
+    "cont": "ana",
+    "mesaj": "O nouă autentificare eșuată"
+  },
+  {
+    "id": 1003,
+    "nivel": "warning",
+    "sursa": "launchd",
+    "cont": "ana",
+    "mesaj": "A fost încărcat un agent nou"
+  },
+  {
+    "id": 9000,
+    "nivel": "critical",
+    "sursa": "kernel",
+    "cont": "SYSTEM",
+    "mesaj": "Repornire neașteptată a sistemului"
+  },
+  {
+    "id": 1002,
+    "nivel": "critical",
+    "sursa": "auditd",
+    "cont": "ana",
+    "mesaj": "Configurația de audit a fost modificată"
+  },
+  {
+    "id": 2001,
+    "nivel": "information",
+    "sursa": "authd",
+    "cont": "ana",
+    "mesaj": "Autentificare reușită"
+  },
+  {
+    "id": 2002,
+    "nivel": "information",
+    "sursa": "loginwindow",
+    "cont": "ana",
+    "mesaj": "Sesiunea utilizatorului a fost închisă"
+  },
+  {
+    "id": 2003,
+    "nivel": "information",
+    "sursa": "launchd",
+    "cont": "SYSTEM",
+    "mesaj": "Serviciul de sistem a pornit"
+  }
+]

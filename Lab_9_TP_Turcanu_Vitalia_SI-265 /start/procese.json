@@ -1,0 +1,44 @@
+[
+  {
+    "pid": 101,
+    "nume": "launchd",
+    "user": "SYSTEM",
+    "cale": "/sbin/launchd"
+  },
+  {
+    "pid": 740,
+    "nume": "kernel_task",
+    "user": "SYSTEM",
+    "cale": "/System/Library/Kernels/kernel"
+  },
+  {
+    "pid": 2100,
+    "nume": "Finder",
+    "user": "ana",
+    "cale": "/System/Library/CoreServices/Finder.app/Contents/MacOS/Finder"
+  },
+  {
+    "pid": 2560,
+    "nume": "Safari",
+    "user": "ana",
+    "cale": "/Applications/Safari.app/Contents/MacOS/Safari"
+  },
+  {
+    "pid": 3120,
+    "nume": "update",
+    "user": "ana",
+    "cale": "/Users/ana/Library/Caches/update"
+  },
+  {
+    "pid": 3450,
+    "nume": "Terminal",
+    "user": "ana",
+    "cale": "/System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal"
+  },
+  {
+    "pid": 3890,
+    "nume": "helper",
+    "user": "ana",
+    "cale": "/Library/LaunchAgents/helper"
+  }
+]

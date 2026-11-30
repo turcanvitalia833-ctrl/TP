@@ -3,6 +3,8 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/TP.iml" filepath="$PROJECT_DIR$/.idea/TP.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/lab-10-tp-turcanu-vitalia-si-265.iml" filepath="$PROJECT_DIR$/.idea/lab-10-tp-turcanu-vitalia-si-265.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/lab-9-tp-turcanu-vitalia-si-265.iml" filepath="$PROJECT_DIR$/.idea/lab-9-tp-turcanu-vitalia-si-265.iml" />
     </modules>
   </component>
 </project>
