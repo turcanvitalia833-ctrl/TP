@@ -1,5 +1,3 @@
-from wsgiref.simple_server import server_version
-
 import requests
 
 BASE_URL = "https://cybercor.org"
@@ -27,7 +25,7 @@ except requests.exceptions.HTTPError as eroare:
 
 
 # Itemul 11
-response=requests.get(BASE_URL,timeout=TIMEOUT)
+response = requests.get(BASE_URL, timeout=TIMEOUT)
 print("Primele 200 caractere")
 print(response.text[:200])
 
@@ -51,7 +49,7 @@ for nume,valoare in  response.headers.items():
 #Itemul 13
 
 response=requests.get(BASE_URL,timeout=TIMEOUT)
-print("Lungimea continutului",len(response.content),bytes)
+print("Lungimea continutului:", len(response.content), "bytes")
 
 #Itemul 14
 
@@ -94,7 +92,7 @@ print(response.json())
 response=requests.head(BASE_URL,timeout=TIMEOUT)
 print("Status head",response.status_code)
 print("Content-type",response.headers.get("Content-type"))
-print("Lungiea la body",len(response.content))
+print("Lungimea corpului:", len(response.content), "bytes")
 
 
 #Itemul 18

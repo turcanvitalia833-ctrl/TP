@@ -29,8 +29,6 @@ def parse_url(url):
 
 print("\nItemul 35")
 parse_url("https://cybercor.org/path?x=1#top")
-
-
 # Itemul 36
 def complete_urls(base, links):
     """Transforma linkurile relative in URL-uri complete."""
@@ -52,10 +50,21 @@ for link in complete_urls(BASE_URL, links):
 
 # Itemul 37
 def extract_links(html):
-    """Extrage linkurile href fara duplicate."""
-    links = re.findall(r'href="([^"]+)"', html)
+    """Extrage linkurile href, indiferent de tipul ghilimelelor din HTML."""
+    class LinkParser(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.links = []
 
-    return list(dict.fromkeys(links))
+        def handle_starttag(self, tag, attrs):
+            if tag == "a":
+                href = dict(attrs).get("href")
+                if href:
+                    self.links.append(href)
+
+    parser = LinkParser()
+    parser.feed(html)
+    return list(dict.fromkeys(parser.links))
 
 
 print("\nItemul 37")
@@ -74,13 +83,14 @@ def split_links(links, domain):
     interne = []
     externe = []
 
-    base = "https://" + domain
+    base = domain if "://" in domain else "https://" + domain
+    domeniu_baza = urlparse(base).hostname
 
     for link in links:
         url_complet = urljoin(base, link)
-        domeniu_link = urlparse(url_complet).netloc
+        domeniu_link = urlparse(url_complet).hostname
 
-        if domeniu_link == domain:
+        if domeniu_link and domeniu_baza and domeniu_link.lower() == domeniu_baza.lower():
             interne.append(url_complet)
         else:
             externe.append(url_complet)
