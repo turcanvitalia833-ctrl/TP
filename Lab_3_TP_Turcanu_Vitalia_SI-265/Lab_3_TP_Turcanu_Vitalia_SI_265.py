@@ -30,14 +30,15 @@ def fisa_student(nume, grupa, media):
 
 # Itemul 6
 def initiale(nume_complet):
-    rezultat = ""
-    for cuvant in nume_complet.strip().split():
-        rezultat += cuvant[0].upper() + "."
-    return rezultat
+    cuvinte = nume_complet.split()
+    return "".join(f"{cuvant[0].upper()}." for cuvant in cuvinte)
 
 
 # Itemul 7
 def calificativ(nota):
+    if not 0 <= nota <= 10:
+        raise ValueError("Nota trebuie sa fie intre 0 si 10.")
+
     if nota >= 9:
         return "excelent"
     elif nota >= 7:
@@ -65,6 +66,11 @@ def fizzbuzz(n):
 
 # Itemul 9
 def pret_final(pret, reducere=0):
+    if pret < 0:
+        raise ValueError("Pretul nu poate fi negativ.")
+    if not 0 <= reducere <= 100:
+        raise ValueError("Reducerea trebuie sa fie intre 0 si 100.")
+
     suma_reducerii = pret * reducere / 100
     return round(pret - suma_reducerii, 2)
 
