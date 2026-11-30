@@ -192,7 +192,11 @@ def e_brute_force(counts, ip, prag=10):
     e_brute_force(Counter({"203.0.113.9": 13}), "203.0.113.9")  ->  True
     e_brute_force(acelasi, "198.51.100.7")                      ->  False
     e_brute_force(acelasi, "lipsa")                             ->  False
+
+    Pragul trebuie sa fie cel putin 1, ca la suspecti().
     """
+    if prag < 1:
+        raise ValueError("prag invalid: %s (cel putin 1)" % prag)
     return counts.get(ip, 0) >= prag
 
 
