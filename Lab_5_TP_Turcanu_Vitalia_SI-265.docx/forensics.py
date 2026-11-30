@@ -49,7 +49,7 @@ def metadate(cale):
 # Itemul 11
 def sfarsit_png(date):
     if not date.startswith(b"\x89PNG\r\n\x1a\n"):
-        return 0
+        raise ValueError("Fisierul nu are semnatura PNG.")
     pozitie = 8
     while pozitie + 12 <= len(date):
         lungime = struct.unpack(">I", date[pozitie:pozitie + 4])[0]
