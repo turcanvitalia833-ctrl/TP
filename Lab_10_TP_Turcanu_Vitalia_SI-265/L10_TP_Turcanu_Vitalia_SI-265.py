@@ -94,24 +94,26 @@ def tip(head):
 
 """Sarcina 2."""
 def amprenta_fisier(cale):
-    with open(cale, "rb") as f:      # "rb" = binar; with = inchide singur
-        date = f.read()
-        return{
-           "nume":os.path.basename(cale),
-           "tip":tip(date[:8]),
-           "sha256":hashlib.sha256(date).hexdigest()[:16]
-        }
+    digest = hashlib.sha256()
+    with open(cale, "rb") as f:  # "rb" = binar; with inchide fisierul
+        head = f.read(8)
+        digest.update(head)
+        for bucata in iter(lambda: f.read(65536), b""):
+            digest.update(bucata)
+
+    return {
+        "nume": os.path.basename(cale),
+        "tip": tip(head),
+        "sha256": digest.hexdigest()[:16],
+    }
 
 """Sarcina 3"""
 def scaneaza(folder):
-
     rez = []
-    for nume in sorted(os.listdir(folder)):
-        cale = os.path.join(folder, nume)
-        if os.path.isfile(cale):
-          rez.append(amprenta_fisier(cale))
-
-
+    with os.scandir(folder) as intrari:
+        for intrare in sorted(intrari, key=lambda element: element.name):
+            if intrare.is_file(follow_symlinks=False):
+                rez.append(amprenta_fisier(intrare.path))
     return rez
 
 """Sarcina 4."""
@@ -537,7 +539,7 @@ def instructiuni():
     print("""
    1. Lasa acest program pornit, intr-un terminal (cmd).
 
-   2. Deschide fisierul  L10_TP_Nume_Prenume_SI-26x.py  intr-un editor.
+   2. Deschide fisierul  L10_TP_Turcanu_Vitalia_SI-265.py  intr-un editor.
 
    3. PARTEA A: completezi functiile tip, amprenta_fisier, scaneaza,
       formateaza. Fiecare are un  # TODO  si se termina cu
