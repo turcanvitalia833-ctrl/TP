@@ -108,7 +108,7 @@ def nume(cale):
 
     nume("/usr/bin/find")  ->  "find"
     """
-    return cale.rsplit("/", 1)[-1]
+    return cale.replace("\\", "/").rstrip("/").rsplit("/", 1)[-1]
 
 
 def suid_constatari(cale):
@@ -142,6 +142,8 @@ def sudo_constatari(cale):
     """
     rezultat = []
     for rand in citeste_linii(cale):
+        if " : " not in rand:
+            raise ValueError("Rand sudo invalid: " + rand)
         user, drept = rand.split(" : ", 1)
         rezultat.append({"user": user, "drept": drept,
                          "risc": "mare" if "NOPASSWD" in drept else "normal"})
@@ -161,6 +163,8 @@ def cron_constatari(cale):
     rezultat = []
     for rand in citeste_linii(cale):
         campuri = rand.split()
+        if len(campuri) < 7:
+            raise ValueError("Rand crontab incomplet: " + rand)
         rezultat.append({"user": campuri[5],
                          "comanda": " ".join(campuri[6:])})
     return rezultat
