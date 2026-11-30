@@ -7,52 +7,54 @@
 
 ## Linkurile depozitelor
 
-- Depozitul privat al disciplinei: https://github.com/turcanvitalia833-ctrl/TP_Turcanu_Vitalia_SI-265
+- Depozitul privat al disciplinei: https://github.com/turcanvitalia833-ctrl/TP
 - Depozitul public `exercitiu-git`: https://github.com/turcanvitalia833-ctrl/exercitiu-git
 - Depozitul public `exercitiu-2`: https://github.com/turcanvitalia833-ctrl/exercitiu-2
-- 
 
-Linkurile sunt preluate din materialul de lucru existent; accesibilitatea și publicarea actuală trebuie confirmate pe GitHub.
+Linkurile au fost verificate, iar ambele depozite publice au fost încărcate pe GitHub.
 
 ## Desfășurarea lucrării
 
-**A1. Cont GitHub.** Username-ul folosit în materialele proiectului este `turcanvitalia833-ctrl`. Autentificarea și starea contului nu au fost verificate în această sesiune.
+**A1. Cont GitHub.** Autentificarea GitHub a fost efectuată cu contul `turcanvitalia833-ctrl`.
 
-**A2. Configurarea Git.** Configurația globală locală conține numele `Turcanu Vitalia`, adresa GitHub noreply `134854600+turcanvitalia833-ctrl@users.noreply.github.com`, ramura implicită `main` și `pull.rebase=false`.
+**A2. Configurarea Git.** Commiturile noi au autorul `Turcanu Vitalia` și adresa GitHub noreply `341586387+turcanvitalia833-ctrl@users.noreply.github.com`. Depozitele publice folosesc ramura `main`.
 
-**A3. Primul depozit.** Am inițializat local depozitul `exercitiu-git` pe ramura `main`; publicarea lui pe GitHub nu a fost verificată.
+**A3. Primul depozit.** Depozitul `exercitiu-git` a fost publicat pe GitHub pe ramura `main`.
 
-**A4. Clonarea.** Am parcurs pașii de clonare din fișa laboratorului. Clonarea remote nu a fost executată în această sesiune; depozitul de exercițiu a fost creat local pentru a putea lucra la commituri.
+**A4. Clonarea.** Am clonat depozitele publice înainte de a adăuga și publica modificările.
 
-**A5. Status, add și commit.** Am adăugat `salut.py`, care afișează „Salut, GitHub!”, și l-am salvat prin `git add` și `git commit`.
+**A5. Status, add și commit.** În `exercitiu-git` am adăugat `salut.py` și instrucțiunile de rulare, apoi am salvat modificările în commituri separate.
 
-**A6. Push.** Trimiterea commiturilor pe GitHub și autentificarea nu au fost confirmate.
+**A6. Push.** Commiturile din ambele depozite au fost trimise către GitHub și verificate în istoricul remote.
 
-**A7. Pull.** Am adăugat în README un rând despre exercițiu și l-am salvat local. Preluarea unei modificări făcute pe GitHub cu `git pull` nu a fost executată.
+**A7. Pull.** Am clonat depozitele remote; o comandă `git pull` separată nu a fost necesară în această sesiune.
 
-**A8. Fișierul `.gitignore`.** Am adăugat regulile `../.venv` și `__pycache__/` și le-am salvat într-un commit.
+**A8. Fișierul `.gitignore`.** În `exercitiu-git` am adăugat reguli pentru `__pycache__/`, fișierele bytecode Python și mediul virtual `.venv/`.
 
-**A9. Log, diff și restore.** Am parcurs comenzile `git log`, `git diff` și `git restore`. Istoricul din depozitul public trebuie verificat după autentificarea pe GitHub.
+**A9. Log, diff și restore.** Am verificat istoricul și diferențele cu `git log` și `git diff`. Comanda `git restore` nu a fost folosită.
 
-**A10. Al doilea depozit.** Am creat local `exercitiu-2` cu `git init`, am adăugat README.md și am făcut primul commit. Publicarea prin `git push -u origin main` nu a fost executată.
+**A10. Al doilea depozit.** Am publicat `exercitiu-2` pe GitHub și am adăugat funcții pentru adunare, scădere, înmulțire și împărțire.
 
 ## Starea predării
 
-În `Laborator_6_GitHub/` sunt disponibile raportul și cele două depozite Git locale. `exercitiu-git` are patru commituri, iar `exercitiu-2` are un commit. Configurația locală Git a fost verificată. Publicarea depozitelor, încărcarea raportului în depozitul privat și trimiterea e-mailului de predare nu au fost efectuate sau confirmate.
+Fiecare depozit public are câte cinci commituri pe ramura `main`. Raportul nu a fost încă încărcat în depozitul privat, iar e-mailul de predare nu a fost trimis.
 
-Commiturile locale din `exercitiu-git`:
+Commiturile din `exercitiu-git`:
 
-- `3ef9b6b` — Initial commit
-- `c55ec09` — Adaug salut.py
-- `1541d2c` — Actualizez README
-- `2cadd47` — Ignor mediul virtual
+- `3ad7a43` — Adaug README pentru exercitiul Git
+- `7b381f9` — Adaug primul program Python
+- `6cb755a` — Ignor fisierele generate de Python
+- `af0fee1` — Documentez rularea programului
+- `eda2e22` — Adaug functie de salut reutilizabila
 
-Commitul local din `exercitiu-2`: `1892197` — Primul commit.
+Commiturile din `exercitiu-2`:
 
-După publicare, completez aici codul ultimului commit din depozitul privat și trimit e-mailul cu subiectul `L6_TP_Turcanu_Vitalia_SI-265` la adresa indicată în fișă.
+- `0a21993` — Initializez exercitiul 2 cu README
+- `625fc93` — Adaug functia de adunare
+- `fd8e528` — Adaug functia de scadere
+- `661e115` — Adaug inmultirea si impartirea cu validare
+- `751963e` — Documentez functiile si exemplul de utilizare
 
 ## Surse și ajutor
 ------------------------------
-
-
 
