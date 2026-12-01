@@ -1,8 +1,0 @@
-version = 1
-revision = 5
-requires-python = ">=3.9"
-
-[[package]]
-name = "lab-10-tp-turcanu-vitalia-si-265"
-version = "0.1.0"
-source = { virtual = "." }
